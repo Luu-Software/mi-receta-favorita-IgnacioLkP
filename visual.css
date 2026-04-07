@@ -1,0 +1,53 @@
+h2{
+    font-size:55px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+    transition: color 0.3s ease;
+}
+
+h4{
+    font-size:20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+
+h1 {
+    font-size:25px;
+    font-family: 'Franklin Gothic Medium';
+    font-weight: normal;
+}
+
+h3{
+    font-size:20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    font-size:25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h5{
+    font-size:20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+img{
+    width: 300px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+body{
+    background: linear-gradient(rgb(248, 217, 42), rgb(19, 145, 2))
+}
+ul{
+    list-style-type: none;
+}
+
+h6{
+    font-size:20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+h2:hover{
+    color: rgb(253, 7, 7);
+}
